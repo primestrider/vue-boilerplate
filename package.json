@@ -20,7 +20,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/vue-query": "^5.108.9",
     "@vueuse/core": "^13.9.0",
-    "@vueuse/integrations": "^13.9.0",
+    "@vueuse/integrations": "^15.1.0",
     "axios": "^1.22.0",
     "date-fns": "^4.4.0",
     "pinia": "^3.0.4",
