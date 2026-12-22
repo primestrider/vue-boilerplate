@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { toTypedSchema } from "@vee-validate/zod"
 import { storeToRefs } from "pinia"
 import { useField, useForm } from "vee-validate"
 
 import { translate } from "@/plugins/language"
+import { toTypedSchema } from "@/plugins/vee-validate/zod"
 import BaseFormField from "@/shared/components/BaseFormField.vue"
 import { useBaseFieldError } from "@/shared/composables/useBaseFieldError"
 
